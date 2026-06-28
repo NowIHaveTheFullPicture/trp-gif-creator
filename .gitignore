@@ -1,0 +1,4 @@
+complete-gif/
+*.mov
+*.mp4
+*_loader.lua
