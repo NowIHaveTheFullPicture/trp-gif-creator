@@ -4,7 +4,9 @@ Play animated GIFs inside **World of Warcraft** using [TRP3: Extended](https://w
 
 Each GIF frame is encoded into compact base62 run-length data. A shared global palette keeps colors consistent across frames. In-game, a `C_Timer` loop swaps frames at the original timing to recreate the animation.
 
-![example gif](excited-rachel-is-jumping-for-joy-friends-usagif.gif)
+| Source GIF | In-game result |
+|:---:|:---:|
+| ![source](excited-rachel-is-jumping-for-joy-friends-usagif.gif) | ![in-game](result-in-game.gif) |
 
 ---
 
